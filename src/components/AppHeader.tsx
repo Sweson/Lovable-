@@ -16,7 +16,7 @@ export default function AppHeader() {
     <header className="border-b bg-background">
       <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-4">
         <Link to="/app" className="font-semibold tracking-tight">
-          FacilitatorOS
+          Klarvis
         </Link>
         <div className="flex items-center gap-3">
           <span className="hidden text-sm text-muted-foreground sm:inline">

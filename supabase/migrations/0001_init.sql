@@ -1,4 +1,4 @@
--- FacilitatorOS — schema, RLS, storage och realtime.
+-- Klarvis — schema, RLS, storage och realtime.
 create extension if not exists pgcrypto;
 
 -- ---------------------------------------------------------------------------

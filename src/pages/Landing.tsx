@@ -6,7 +6,7 @@ export default function Landing() {
   return (
     <div className="min-h-screen bg-background">
       <header className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4">
-        <span className="text-lg font-semibold tracking-tight">FacilitatorOS</span>
+        <span className="text-lg font-semibold tracking-tight">Klarvis</span>
         <Link to="/login">
           <Button variant="ghost" size="sm">
             Logga in
